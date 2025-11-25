@@ -1,0 +1,28 @@
+BOSTON HOUSING DATASET - DATA SPLIT SUMMARY
+================================================================================
+
+Original Dataset: 506 samples, 14 features
+
+SPLITS:
+  Training:   323 samples (63.8%)
+  Validation: 80 samples (15.8%)
+  Test:       103 samples (20.4%)
+
+TARGET VARIABLE (MEDV) STATISTICS:
+  Training Set:
+    Mean: $22.30
+    Std:  $9.19
+    Min:  $5.00
+    Max:  $50.00
+
+  Validation Set:
+    Mean: $23.34
+    Std:  $10.16
+    Min:  $7.50
+    Max:  $50.00
+
+  Test Set:
+    Mean: $22.64
+    Std:  $8.44
+    Min:  $7.20
+    Max:  $50.00
