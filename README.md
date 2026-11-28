@@ -51,8 +51,8 @@ Python · pandas · NumPy · scikit-learn · Matplotlib · Seaborn · Streamlit
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/reyan2541/houseprice_regression.git
-cd houseprice_regression
+git clone https://github.com/reyan2541/boston-house-price-prediction.git
+cd boston-house-price-prediction
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
@@ -66,7 +66,7 @@ streamlit run app.py
 ## 🗂️ Project Structure
 
 ```
-houseprice_regression/
+boston-house-price-prediction/
 ├── house_price_prediction.py   # full pipeline: EDA → cleaning → features → training → evaluation
 ├── app.py                      # Streamlit prediction interface
 ├── prepare_data_splits.py      # creates train / validation / test splits
